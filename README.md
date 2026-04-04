@@ -52,12 +52,18 @@ Example Response:
   "execution": "Calendar Agent scheduled event",
   "result": "Event scheduled"
 }
+
+---
+
 🛠️ Tech Stack
 Python
 FastAPI
 Google Cloud Run
 Docker
 Google ADK (architecture inspiration)
+
+---
+
 🚀 Deployment
 Build:
 gcloud builds submit --tag gcr.io/<PROJECT_ID>/multi-agent
@@ -67,6 +73,9 @@ gcloud run deploy multi-agent \
   --platform managed \
   --region asia-south1 \
   --allow-unauthenticated
+
+---
+  
 📁 Project Structure
 multi_agent_assistant/
 │── main.py
@@ -76,22 +85,30 @@ multi_agent_assistant/
 │── Dockerfile
 │── requirements.txt
 │── .env
+
+---
+
 🎯 Key Highlights
 Demonstrates multi-agent coordination
 Shows intent-based routing
 Designed for scalability and modularity
 Easily extendable to real-world integrations
+
+---
+
 🎬 Demo
-
 Explain in demo:
-
 Input → Planner → Agent → Output
 Show real API call using /agent
+
+---
+
 📌 Future Improvements
 Real database integration (Firestore / AlloyDB)
 Google Calendar API integration
 Frontend dashboard
 Persistent memory
-👤 Author
 
+
+👤 Author
 Aayush Kumar Singh
